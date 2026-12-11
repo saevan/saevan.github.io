@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T16:12:09+07:00",
+  "title": "Design System: Samuel Evan HB Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "accent": { "role": "primary", "displayName": "Working Blue", "canonical": "#2563eb", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#93c5fd", "#dbeafe", "#eff6ff"] },
+      "accent-strong": { "role": "primary", "displayName": "Pressed Blue", "canonical": "#1d4ed8", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#93c5fd", "#dbeafe", "#eff6ff"] },
+      "ink": { "role": "neutral", "displayName": "Slate Ink", "canonical": "#0f172a", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "text": { "role": "neutral", "displayName": "Slate Text", "canonical": "#334155", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "muted": { "role": "neutral", "displayName": "Slate Muted", "canonical": "#64748b", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "marker": { "role": "neutral", "displayName": "Slate Marker", "canonical": "#94a3b8", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "line-strong": { "role": "neutral", "displayName": "Hairline Strong", "canonical": "#cbd5e1", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#e2e8f0", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "soft": { "role": "neutral", "displayName": "Soft Paper", "canonical": "#f8fafc", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#ffffff", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#ffffff"] },
+      "selection": { "role": "primary", "displayName": "Selection Blue Wash", "canonical": "#dbe6ff", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#93c5fd", "#dbe6ff", "#eff6ff"] },
+      "status-live-ink": { "role": "status", "displayName": "Live Green Ink", "canonical": "#065f46", "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#059669", "#10b981", "#6ee7b7", "#d1fae5", "#ecfdf5"] },
+      "status-live-bg": { "role": "status", "displayName": "Live Green Wash", "canonical": "#e7f7ef", "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#059669", "#10b981", "#6ee7b7", "#e7f7ef", "#ecfdf5"] },
+      "status-live-dot": { "role": "status", "displayName": "Live Green Dot", "canonical": "#10b981", "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#059669", "#10b981", "#6ee7b7", "#d1fae5", "#ecfdf5"] },
+      "status-private-ink": { "role": "status", "displayName": "Private Slate Ink", "canonical": "#475569", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#475569", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "status-private-bg": { "role": "status", "displayName": "Private Slate Wash", "canonical": "#f1f5f9", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#f1f5f9", "#f8fafc"] },
+      "viewer-scrim": { "role": "neutral", "displayName": "Viewer Scrim", "canonical": "rgba(2, 6, 23, 0.86)", "tonalRamp": ["#020617", "#0f172a", "#1e293b", "#334155", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The hero H1 only, max 19ch." },
+      "display-close": { "displayName": "Display Close", "purpose": "The contact heading only." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings (h2)." },
+      "figure": { "displayName": "Figure", "purpose": "The four about-section facts, tabular numerals; 1.25rem under 640px." },
+      "title": { "displayName": "Title", "purpose": "Project, experience and education titles (h3)." },
+      "lede": { "displayName": "Lede", "purpose": "Hero paragraph, max 36rem." },
+      "body": { "displayName": "Body", "purpose": "All running copy; 1rem under 640px. Prose max 62ch." },
+      "body-sm": { "displayName": "Body Small", "purpose": "Section sub-lines, organisation lines, skill items, viewer caption." },
+      "button": { "displayName": "Button", "purpose": "Primary and ghost buttons." },
+      "label": { "displayName": "Label", "purpose": "Dates, years, captions, footer, certificate button text, viewer count." },
+      "label-sm": { "displayName": "Label Small", "purpose": "Status chips, language switch, tags, channel labels." }
+    },
+    "shadows": [
+      { "name": "action-lift", "value": "0 1px 2px rgba(15, 23, 42, 0.12), 0 8px 20px -12px rgba(15, 23, 42, 0.35)", "purpose": "The primary button only." },
+      { "name": "portrait-drop", "value": "0 30px 60px -36px rgba(15, 23, 42, 0.45)", "purpose": "The hero portrait frame only." },
+      { "name": "viewer-drop", "value": "0 30px 80px -30px rgba(0, 0, 0, 0.7)", "purpose": "The enlarged image inside the image viewer." },
+      { "name": "caption-scrim", "value": "linear-gradient(to top, rgba(15, 23, 42, 0.86) 0%, rgba(15, 23, 42, 0.55) 55%, rgba(15, 23, 42, 0)); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45)", "purpose": "Legibility for gallery captions over photos." },
+      { "name": "nav-glass", "value": "background: rgba(255, 255, 255, 0.92); backdrop-filter: saturate(1.4) blur(10px)", "purpose": "Sticky nav surface; gains a 1px hairline bottom border after 8px of scroll." },
+      { "name": "focus-ring", "value": "outline: 2px solid #2563eb; outline-offset: 3px; border-radius: 6px", "purpose": "Every :focus-visible element." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "House curve for every eased transition and the hero entrance." },
+      { "name": "state", "value": "0.2s", "purpose": "Colour, background and border changes on hover; button 1px lift." },
+      { "name": "nudge", "value": "0.25s", "purpose": "Outbound arrow nudge (2px up-right), project row wash, viewer image fade." },
+      { "name": "nav-border", "value": "0.3s", "purpose": "Nav bottom border appearing on scroll." },
+      { "name": "viewer-in", "value": "0.35s", "purpose": "Image viewer fade-in." },
+      { "name": "image-zoom", "value": "0.6s / 0.7s", "purpose": "Project screenshot scale 1.03 and gallery photo scale 1.035 on hover." },
+      { "name": "hero-rise", "value": "1s, translateY(12px) to 0, stagger 80ms per item", "purpose": "The single orchestrated entrance; starts from a visible state, transform only." },
+      { "name": "hero-settle", "value": "1.6s, scale(1.06) to 1", "purpose": "Portrait photo settling inside its frame on load." },
+      { "name": "spin", "value": "0.8s linear infinite", "purpose": "Viewer loading spinner." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Disables smooth scroll and the hero entrance." }
+    ],
+    "breakpoints": [
+      { "name": "nav-tight", "value": "1020px" },
+      { "name": "tablet", "value": "900px" },
+      { "name": "phone", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one blue action: Chat WhatsApp, in the hero and the contact section.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z\"/></svg><span>Chat WhatsApp</span></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 12px; font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; font-weight: 560; font-size: 1rem; line-height: 1.2; text-decoration: none; border: 1px solid transparent; cursor: pointer; background: var(--accent, #2563eb); color: #fff; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.12), 0 8px 20px -12px rgba(15, 23, 42, 0.35); transition: background-color 0.2s, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary .ds-icon { width: 1.05em; height: 1.05em; fill: currentColor; } .ds-btn-primary:hover { background: var(--accent-strong, #1d4ed8); transform: translateY(-1px); } .ds-btn-primary:active { transform: translateY(0); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "The quiet partner to the primary action (Lihat proyek).",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\"><span>Lihat proyek</span><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/></svg></a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 12px; font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; font-weight: 560; font-size: 1rem; line-height: 1.2; text-decoration: none; cursor: pointer; color: var(--ink, #0f172a); background: #fff; border: 1px solid var(--line, #e2e8f0); transition: background-color 0.2s, border-color 0.2s; } .ds-btn-ghost .ds-icon { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-btn-ghost:hover { border-color: #cbd5e1; background: var(--soft, #f8fafc); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky translucent bar: brand left, section links and the ID / EN pill switch right.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\">Samuel Evan HB</a><nav><a class=\"ds-nav-link\" href=\"#\">Tentang</a><a class=\"ds-nav-link\" href=\"#\" aria-current=\"true\">Proyek</a><a class=\"ds-nav-link\" href=\"#\">Kontak</a></nav><div class=\"ds-lang\"><button type=\"button\" aria-pressed=\"true\">ID</button><button type=\"button\" aria-pressed=\"false\">EN</button></div></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 68px; padding: 0 24px; background: rgba(255, 255, 255, 0.92); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line, #e2e8f0); font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; } .ds-nav nav { display: flex; gap: 4px; } .ds-brand { font-weight: 650; font-size: 1.0625rem; letter-spacing: -0.01em; color: var(--ink, #0f172a); text-decoration: none; } .ds-nav-link { display: block; padding: 8px 12px; border-radius: 8px; font-size: 0.9375rem; color: var(--text, #334155); text-decoration: none; transition: color 0.2s, background-color 0.2s; } .ds-nav-link:hover { color: var(--ink, #0f172a); background: var(--soft, #f8fafc); } .ds-nav-link[aria-current=\"true\"] { color: var(--ink, #0f172a); font-weight: 550; } .ds-nav-link:focus-visible, .ds-lang button:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; } .ds-lang { display: inline-flex; padding: 3px; border: 1px solid var(--line, #e2e8f0); border-radius: 999px; background: #fff; } .ds-lang button { border: 0; background: transparent; padding: 4px 11px; border-radius: 999px; font: inherit; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; color: var(--muted, #64748b); cursor: pointer; transition: background-color 0.2s, color 0.2s; } .ds-lang button[aria-pressed=\"true\"] { background: var(--ink, #0f172a); color: #fff; } .ds-lang button:not([aria-pressed=\"true\"]):hover { color: var(--ink, #0f172a); }"
+    },
+    {
+      "name": "Status Chips",
+      "kind": "chip",
+      "refersTo": "status-live",
+      "description": "Project status: Live (green wash and dot) or Private (slate wash and lock).",
+      "html": "<span class=\"ds-status ds-status--live\">Demo live</span> <span class=\"ds-status ds-status--private\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/></svg>Privat</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 6px; font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; font-size: 0.8125rem; font-weight: 550; padding: 3px 10px; border-radius: 999px; } .ds-status--live { color: #065f46; background: #e7f7ef; } .ds-status--live::before { content: \"\"; width: 7px; height: 7px; border-radius: 50%; background: #10b981; } .ds-status--private { color: #475569; background: #f1f5f9; } .ds-status .ds-icon { width: 0.95em; height: 0.95em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Tags",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Small method and tool tags under a project description.",
+      "html": "<ul class=\"ds-tags\"><li>Analisis kredit</li><li>PD · LGD · EAD</li><li>Stress test</li></ul>",
+      "css": ".ds-tags { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; } .ds-tags li { font-size: 0.8125rem; color: var(--text, #334155); background: var(--soft, #f8fafc); border: 1px solid var(--line, #e2e8f0); padding: 2px 10px; border-radius: 999px; }"
+    },
+    {
+      "name": "Project Row",
+      "kind": "card",
+      "refersTo": "project-row",
+      "description": "Screenshot plus title, status, description and tags; the whole row is one link and washes soft paper on hover.",
+      "html": "<article class=\"ds-project\"><div class=\"ds-project__shot\"></div><div><div class=\"ds-project__top\"><h3><a class=\"ds-project__link\" href=\"#\">MEZS.id · Platform analisis kredit <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a></h3></div><p>Prototipe platform pembiayaan usaha produktif dengan 6 pilar penilaian dan 20 parameter peringatan dini.</p></div></article>",
+      "css": ".ds-project { position: relative; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 28px; padding: 22px; border-radius: 14px; font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; color: var(--text, #334155); line-height: 1.65; transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-project:hover { background: var(--soft, #f8fafc); } .ds-project__shot { border-radius: 10px; overflow: hidden; border: 1px solid var(--line, #e2e8f0); background: var(--soft, #f8fafc); aspect-ratio: 16 / 10; } .ds-project h3 { margin: 0; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.012em; line-height: 1.3; color: var(--ink, #0f172a); } .ds-project__link { color: inherit; text-decoration: none; } .ds-project__link::after { content: \"\"; position: absolute; inset: 0; border-radius: 14px; } .ds-project__link:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; } .ds-project .ds-icon { display: inline; width: 1.05em; height: 1.05em; vertical-align: -0.12em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-project:hover .ds-icon { transform: translate(2px, -2px); } .ds-project p { margin: 10px 0 0; max-width: 60ch; }"
+    },
+    {
+      "name": "Award Row with Certificate Button",
+      "kind": "custom",
+      "refersTo": "cert-button",
+      "description": "Year, title and event on a hairline row, with a thumbnail button that opens the real certificate.",
+      "html": "<div class=\"ds-award\"><span class=\"ds-award__year\">2025</span><div><div class=\"ds-award__title\">Best Trader</div><div class=\"ds-award__event\">Sharia Capital Market Competition 2025</div></div><button class=\"ds-cert-btn\" type=\"button\"><span class=\"ds-cert-thumb\"></span><span>Sertifikat</span></button></div>",
+      "css": ".ds-award { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 20px; align-items: center; padding: 18px 0; border-top: 1px solid var(--line, #e2e8f0); border-bottom: 1px solid var(--line, #e2e8f0); font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; } .ds-award__year { font-size: 0.875rem; color: var(--muted, #64748b); font-variant-numeric: tabular-nums; } .ds-award__title { font-weight: 600; color: var(--ink, #0f172a); line-height: 1.35; } .ds-award__event { font-size: 0.9375rem; color: var(--muted, #64748b); margin-top: 2px; } .ds-cert-btn { display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line, #e2e8f0); background: #fff; border-radius: 10px; padding: 5px 12px 5px 5px; cursor: pointer; font: inherit; font-size: 0.875rem; font-weight: 550; color: var(--ink, #0f172a); transition: border-color 0.2s, background-color 0.2s; } .ds-cert-thumb { width: 46px; height: 32px; border-radius: 6px; background: #e2e8f0; } .ds-cert-btn:hover { border-color: #cbd5e1; background: var(--soft, #f8fafc); } .ds-cert-btn:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; }"
+    },
+    {
+      "name": "Contact Channel Row",
+      "kind": "custom",
+      "refersTo": "channel-row",
+      "description": "Icon, small label over value, and an outbound arrow that turns blue on hover.",
+      "html": "<a class=\"ds-channel\" href=\"#\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"/><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/></svg><span><span class=\"ds-channel__label\">Email</span><span class=\"ds-channel__value\">samuelevanvan@gmail.com</span></span><svg class=\"ds-icon ds-go\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-channel { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 18px 4px; text-decoration: none; border-top: 1px solid var(--line, #e2e8f0); border-bottom: 1px solid var(--line, #e2e8f0); font-family: \"Hanken Grotesk\", ui-sans-serif, system-ui, sans-serif; transition: background-color 0.2s; } .ds-channel:hover { background: var(--soft, #f8fafc); } .ds-channel:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 3px; } .ds-channel .ds-icon { width: 20px; height: 20px; color: var(--muted, #64748b); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-channel__label { display: block; font-size: 0.8125rem; color: var(--muted, #64748b); } .ds-channel__value { display: block; color: var(--ink, #0f172a); font-weight: 550; } .ds-channel .ds-go { color: #94a3b8; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s; } .ds-channel:hover .ds-go { color: var(--accent, #2563eb); transform: translate(2px, -2px); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clean Record",
+    "overview": "The site is a record, set down plainly: who Samuel is, what he has won, and what he has built, each fact sitting on its own hairline-ruled row with the proof one click away. It is the category-standard personal portfolio, executed with care rather than with a concept. White paper, slate ink, one working blue, one sans family. Nothing decorates; every element either states a fact, shows proof (a certificate, a screenshot, a photo), or moves the visitor toward WhatsApp or email.\n\nDensity is calm and skimmable. Each section is a two-column spread: a short heading and one muted line on the left (sticky on desktop), the content on the right. Rows are divided by 1px rules instead of being boxed in cards, so a recruiter can scan dates, titles and numbers down one edge. Depth is almost absent: three soft shadows exist in the whole system, and each marks something you can act on or look at closely.\n\nThe system refuses the incumbent look it replaced: the centered hero, the icon-card grid, and the glowing-blue template. Motion is one orchestrated hero entrance plus quiet state changes; under reduced motion, it all stops.",
+    "keyCharacteristics": [
+      "White ground, slate ink, one blue (accent) kept for the primary action, focus, and the hovered contact arrow.",
+      "One variable sans (Hanken Grotesk) carries every role through weight (400 to 650) and tight negative tracking on large sizes.",
+      "Hairline rules (1px, line) separate rows; cards and boxes are avoided.",
+      "Tabular numerals on every date, year, figure and phone number.",
+      "Only real photos and real product screenshots; every certificate and gallery photo opens in one shared full-screen viewer.",
+      "Bilingual (ID / EN) with a pill switch in the nav."
+    ],
+    "rules": [
+      { "name": "The One Blue Rule", "body": "Blue marks the single action that matters (WhatsApp), focus, and the contact arrow on hover. In-text links and nav links stay ink or slate; they rely on underline or hover wash, not colour.", "section": "colors" },
+      { "name": "The Status-Only Green Rule", "body": "Green appears only inside the Live status chip. It is a signal, not a second accent.", "section": "colors" },
+      { "name": "The Tabular Facts Rule", "body": "Every date, year, figure and phone number is set with tabular numerals, so columns of numbers line up on a skim.", "section": "typography" },
+      { "name": "The One Family Rule", "body": "No second typeface. New roles are made from size, weight and tracking inside Hanken Grotesk.", "section": "typography" },
+      { "name": "The Flat Rows Rule", "body": "Rows, cards, chips and tags never carry a shadow. Hover is shown by the soft-paper wash, a border shift to hairline-strong, or a 1px to 2px nudge, not by lifting.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep the accent blue (#2563eb) to the primary action, the focus ring, the caret and the hovered contact arrow (The One Blue Rule).",
+      "Do separate list items with 1px hairline rules (#e2e8f0) instead of boxing them in cards.",
+      "Do set every date, year, figure and phone number in tabular numerals.",
+      "Do use only real photos and real product screenshots; put screenshots in a 16:10 frame with a 1px hairline and 10px radius.",
+      "Do open every certificate and gallery photo in the one shared viewer, with keyboard stepping and focus return.",
+      "Do ease all motion with cubic-bezier(0.16, 1, 0.3, 1); start entrances from an already-visible state (transform only) and switch them off under prefers-reduced-motion.",
+      "Do lay sections out as a heading column (4 parts, sticky on desktop) beside a content column (8 parts)."
+    ],
+    "donts": [
+      "Don't use a centered hero, an icon-card grid, or a glowing-blue template; the direction contract refuses the incumbent look.",
+      "Don't add a second accent hue; green lives only inside the Live status chip.",
+      "Don't add a second typeface; Hanken Grotesk carries every role.",
+      "Don't put shadows on rows, chips, tags or containers; the three shadows belong to the primary button, the portrait and the viewer image.",
+      "Don't add stock imagery, illustrations or decorative graphics."
+    ]
+  }
+}

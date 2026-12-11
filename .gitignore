@@ -1,0 +1,12 @@
+# copy of the old site, kept only on the owner's laptop
+original/
+
+# Impeccable working files (mock-ups, screenshots, question logs)
+.impeccable/*
+!.impeccable/design.json
+!.impeccable/surfaces/
+
+# system files
+.DS_Store
+Thumbs.db
+desktop.ini
